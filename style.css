@@ -81,3 +81,37 @@ body {
     border-radius: 8px;
     text-decoration: none;
 }
+
+.about {
+    padding: 100px 10%;
+    background: #111c32;
+}
+
+.about-content {
+    max-width: 750px;
+}
+
+.section-subtitle {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.about h2 span {
+    color: #a78bfa;
+}
+
+.about-content p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about .btn {
+    margin-top: 10px;
+}
