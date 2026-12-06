@@ -248,3 +248,131 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+.experience {
+    padding: 100px 10%;
+    background: #0f172a;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.experience-card {
+    background: #1e293b;
+    padding: 30px;
+    border-left: 4px solid #a78bfa;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.experience-card:hover {
+    transform: translateX(8px);
+}
+
+.experience-date {
+    color: #a78bfa;
+    font-size: 14px;
+}
+
+.experience-card h3 {
+    margin: 15px 0 8px;
+    font-size: 22px;
+}
+
+.experience-card h4 {
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+.experience-card p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.contact {
+    padding: 100px 10%;
+    background: #111c32;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.contact-info h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-item strong {
+    color: #a78bfa;
+}
+
+.contact-item a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #a78bfa;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: white;
+    font-family: inherit;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #a78bfa;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
